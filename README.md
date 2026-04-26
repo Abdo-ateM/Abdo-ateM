@@ -107,7 +107,7 @@ Repository: https://github.com/Abdo-ateM/machine-learning-regularization-compari
 
 ---
 
-### Video Colorization Deep Learning
+### Computer Vision / Video Colorization
 
 Deep learning video colorization pipeline using **MobileNetV2 U-Net**, **TensorFlow/Keras**, **OpenCV**, LAB color space, and FFmpeg.
 

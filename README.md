@@ -27,15 +27,17 @@ What this shows:
 
 ### sktime-mcp — Agentic AI / MCP Tooling
 
-I opened a documentation pull request to **sktime-mcp**, an MCP server that exposes sktime’s time-series machine learning registry and workflows to LLM agents.
+I merged a documentation pull request to **sktime-mcp**, an MCP server that exposes sktime’s time-series machine learning registry and workflows to LLM agents.
 
 **Contribution:** clarified first-time setup instructions, `.venv` usage, and MCP client fallback guidance using `python -m sktime_mcp.server`.
+
+**Status:** Merged
 
 **PR:** https://github.com/sktime/sktime-mcp/pull/299
 
 What this shows:
 
-- Open-source documentation contribution
+- Merged open-source documentation contribution
 - Agentic AI / MCP ecosystem awareness
 - Developer tooling and setup clarity
 - Practical understanding of Python environments
